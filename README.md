@@ -39,3 +39,5 @@ PHPUnit, from each plugin folder: `./test.sh`.
 ## Licence
 
 GPL-3.0-or-later. See [LICENSE](LICENSE).
+
+Made by [Lambros Stravelakis](https://stravelakis.com/). Tool page: [DogMatcher](https://stravelakis.com/project/dogmatcher/).
